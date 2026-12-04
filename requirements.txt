@@ -6,3 +6,4 @@ passlib[bcrypt]==1.9.6
 bcrypt==5.1.0
 python-multipart==0.0.34
 python-dotenv==1.2.4
+opentelemetry-api==1.45.3
