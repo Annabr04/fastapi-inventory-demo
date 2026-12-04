@@ -1,4 +1,11 @@
-inventory.db
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
 .pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+.env
+.DS_Store
+*.db
