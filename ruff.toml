@@ -1,0 +1,4 @@
+# FastAPI's documented pattern is Depends(...) in function defaults.
+# Bugbear B008 flags that call; keep the FastAPI idiom.
+[lint]
+ignore = ["B008"]
